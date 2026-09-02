@@ -1,0 +1,2 @@
+# nailong_yolov11_object_detection
+基于yoloV11n训练的nailong目标检测模型
